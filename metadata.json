@@ -1,0 +1,8 @@
+{
+  "uuid": "workspace-titles@ilya",
+  "name": "Workspace Titles",
+  "description": "Name GNOME workspaces and show their titles in the panel and Overview.",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.workspace-titles"
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.workspace-titles" path="/org/gnome/shell/extensions/workspace-titles/">
+    <key name="panel-position" type="s">
+      <default>'left'</default>
+      <summary>Panel box</summary>
+      <description>Where the Workspace Titles indicator is placed.</description>
+    </key>
+    <key name="provider" type="s">
+      <default>'openai'</default>
+      <summary>AI provider</summary>
+      <description>Provider label used to select the environment API-key fallback.</description>
+    </key>
+    <key name="endpoint" type="s">
+      <default>'https://api.openai.com/v1/chat/completions'</default>
+      <summary>OpenAI-compatible chat endpoint</summary>
+      <description>HTTPS endpoint accepting the OpenAI chat completions request format.</description>
+    </key>
+    <key name="model" type="s">
+      <default>'gpt-4o-mini'</default>
+      <summary>AI model</summary>
+      <description>Model identifier understood by the configured endpoint.</description>
+    </key>
+    <key name="api-key" type="s">
+      <default>''</default>
+      <summary>AI API key</summary>
+      <description>Optional API key. The value is never displayed or logged.</description>
+    </key>
+    <key name="prompt" type="s">
+      <default>'Suggest one concise, descriptive name for this GNOME workspace. Return only the name, with no quotes, numbering, or explanation.'</default>
+      <summary>Workspace naming prompt</summary>
+      <description>Instruction sent to the configured AI service.</description>
+    </key>
+    <key name="auto-name" type="b">
+      <default>false</default>
+      <summary>Automatically generate names</summary>
+      <description>When enabled, ask the AI for a name when a workspace still has its default name.</description>
+    </key>
+    <key name="include-wm-classes" type="b">
+      <default>true</default>
+      <summary>Include application WM classes</summary>
+      <description>Include window manager class metadata in AI context.</description>
+    </key>
+    <key name="include-window-titles" type="b">
+      <default>true</default>
+      <summary>Include window titles</summary>
+      <description>Include visible window title metadata in AI context.</description>
+    </key>
+    <key name="context-max-windows" type="u">
+      <default>20</default>
+      <range min="1" max="100"/>
+      <summary>Maximum windows in AI context</summary>
+      <description>Limits the number of window metadata entries sent for one workspace.</description>
+    </key>
+  </schema>
+</schemalist>
