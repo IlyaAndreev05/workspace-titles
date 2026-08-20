@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: workspace-titles 2\n"
+"Language-Team: Russian <ru@li.org>\n"
+"Last-Translator: Workspace Titles contributors\n"
+"PO-Revision-Date: 2026-08-20 21:10+0300\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Workspace Titles"
+msgstr "Названия рабочих столов"
+
+msgid "Edit workspace name"
+msgstr "Изменить название рабочего стола"
+
+msgid "Generate workspace name with AI"
+msgstr "Сгенерировать название рабочего стола с ИИ"
+
+msgid "Workspace name is locked"
+msgstr "Название рабочего стола заблокировано"
+
+msgid "%d: %s"
+msgstr "%d: %s"
+
+msgid "Unlock workspace name"
+msgstr "Разблокировать название рабочего стола"
+
+msgid "Lock workspace name"
+msgstr "Заблокировать название рабочего стола"
+
+msgid "Rename active workspace…"
+msgstr "Переименовать активный рабочий стол…"
+
+msgid "Generate with AI…"
+msgstr "Сгенерировать с помощью ИИ…"
+
+msgid "Open Preferences…"
+msgstr "Открыть настройки…"
+
+msgid "AI could not generate a workspace name. The existing name was kept."
+msgstr "ИИ не смог сгенерировать название рабочего стола. Существующее название сохранено."
+
+msgid "Workspace is locked; the generated name was discarded."
+msgstr "Рабочий стол заблокирован; сгенерированное название отклонено."
+
+msgid "Name workspace %d"
+msgstr "Название рабочего стола %d"
+
+msgid "Workspace name"
+msgstr "Название рабочего стола"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Workspace %d"
+msgstr "Рабочий стол %d"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Names use GNOME’s native workspace-names setting."
+msgstr "Названия хранятся в стандартной настройке GNOME workspace-names."
+
+msgid "Panel position"
+msgstr "Положение на панели"
+
+msgid "The indicator defaults to the left panel box."
+msgstr "Индикатор по умолчанию находится в левой части панели."
+
+msgid "Left panel box"
+msgstr "Левая часть панели"
+
+msgid "Center panel box"
+msgstr "Центральная часть панели"
+
+msgid "Right panel box"
+msgstr "Правая часть панели"
+
+msgid "Automatically generate names"
+msgstr "Автоматически генерировать названия"
+
+msgid "Only default-named, unlocked workspaces are changed automatically."
+msgstr "Автоматически изменяются только разблокированные рабочие столы со стандартным названием."
+
+msgid "Automatic naming interval"
+msgstr "Интервал автоматической генерации"
+
+msgid "How often to check every eligible workspace (in seconds)."
+msgstr "Как часто проверять подходящие рабочие столы (в секундах)."
+
+msgid "Workspace names"
+msgstr "Названия рабочих столов"
+
+msgid "Blank names become Workspace N. Custom names are preserved."
+msgstr "Пустые названия заменяются на «Рабочий стол N». Пользовательские названия сохраняются."
+
+msgid "Refresh workspace list"
+msgstr "Обновить список рабочих столов"
+
+msgid "Saved in org.gnome.desktop.wm.preferences/workspace-names"
+msgstr "Сохраняется в org.gnome.desktop.wm.preferences/workspace-names"
+
+msgid "Generate with AI"
+msgstr "Сгенерировать с помощью ИИ"
+
+msgid "AI naming"
+msgstr "Генерация названий с помощью ИИ"
+
+msgid "Only WM classes and visible window titles are sent. Screenshots and application contents are never collected."
+msgstr "Передаются только классы окон и видимые заголовки. Снимки экрана и содержимое приложений никогда не собираются."
+
+msgid "Provider"
+msgstr "Провайдер"
+
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "DeepSeek"
+msgstr "DeepSeek"
+
+msgid "OpenRouter"
+msgstr "OpenRouter"
+
+msgid "Custom"
+msgstr "Другой"
+
+msgid "HTTPS endpoint"
+msgstr "HTTPS endpoint"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "API key"
+msgstr "API-ключ"
+
+msgid "Stored locally; never shown in notifications or logs."
+msgstr "Хранится локально; никогда не показывается в уведомлениях или журналах."
+
+msgid "Naming prompt"
+msgstr "Промпт для генерации"
+
+msgid "Include WM classes"
+msgstr "Включать классы окон"
+
+msgid "Application metadata such as org.gnome.Terminal."
+msgstr "Метаданные приложений, например org.gnome.Terminal."
+
+msgid "Include window titles"
+msgstr "Включать заголовки окон"
+
+msgid "Visible title text can contain sensitive information."
+msgstr "Видимый текст заголовков может содержать конфиденциальные сведения."
+
+msgid "Environment key fallback"
+msgstr "Резервный ключ из окружения"
+
+msgid "Uses OPENAI_API_KEY, DEEPSEEK_API_KEY, or OPENROUTER_API_KEY when the setting is empty."
+msgstr "Используются OPENAI_API_KEY, DEEPSEEK_API_KEY или OPENROUTER_API_KEY, если настройка пуста."
+
+msgid "Generating…"
+msgstr "Генерация…"
+
+msgid "AI failed; the existing name was kept."
+msgstr "Ошибка ИИ; существующее название сохранено."
+
+msgid "Generated: %s"
+msgstr "Сгенерировано: %s"

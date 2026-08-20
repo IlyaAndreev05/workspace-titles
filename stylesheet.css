@@ -1,14 +1,45 @@
+.workspace-titles-panel-box {
+  spacing: 2px;
+}
+
 .workspace-titles-label {
   padding: 0 8px;
   font-weight: 600;
 }
 
+.workspace-titles-action {
+  min-width: 18px;
+  min-height: 18px;
+  padding: 2px;
+}
+
+.workspace-titles-action StIcon {
+  icon-size: 14px;
+}
+
+.workspace-titles-menu-row {
+  spacing: 6px;
+  min-height: 32px;
+  padding: 2px 0;
+}
+
+.workspace-titles-menu-row .workspace-titles-action {
+  min-width: 24px;
+  min-height: 24px;
+}
+
+.workspace-titles-overview-thumbnail {
+  min-width: 240px;
+  min-height: 150px;
+}
+
 .workspace-title-overlay {
   color: #ffffff;
-  background-color: rgba(24, 24, 24, 0.82);
-  border-radius: 6px;
-  padding: 4px 9px;
-  margin: 7px;
+  background-color: rgba(24, 24, 24, 0.88);
+  border-radius: 8px;
+  padding: 6px 12px;
+  margin: 8px;
+  font-size: 1.35em;
   font-weight: 700;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
 }

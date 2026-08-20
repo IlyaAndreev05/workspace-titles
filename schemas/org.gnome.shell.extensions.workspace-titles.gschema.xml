@@ -32,9 +32,20 @@
       <description>Instruction sent to the configured AI service.</description>
     </key>
     <key name="auto-name" type="b">
-      <default>false</default>
-      <summary>Automatically generate names</summary>
-      <description>When enabled, ask the AI for a name when a workspace still has its default name.</description>
+      <default>true</default>
+      <summary>Automatically generate workspace names</summary>
+      <description>Periodically ask the configured AI service to name default-named, unlocked workspaces.</description>
+    </key>
+    <key name="auto-name-interval" type="u">
+      <default>300</default>
+      <range min="60" max="86400"/>
+      <summary>Automatic naming interval</summary>
+      <description>Number of seconds between automatic workspace naming attempts.</description>
+    </key>
+    <key name="locked-workspaces" type="as">
+      <default>[]</default>
+      <summary>Locked workspaces</summary>
+      <description>Zero-based workspace indexes whose names cannot be changed by AI generation.</description>
     </key>
     <key name="include-wm-classes" type="b">
       <default>true</default>

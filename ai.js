@@ -20,6 +20,14 @@ function configuredApiKey(settings, provider) {
     const configured = settings.get_string('api-key').trim();
     return configured || environmentKey(provider)?.trim() || '';
 }
+export function hasConfiguredApiKey(settings) {
+    try {
+        const provider = settingString(settings, 'provider', 'openai').toLowerCase();
+        return Boolean(configuredApiKey(settings, provider));
+    } catch (_) {
+        return false;
+    }
+}
 
 function settingString(settings, key, fallback) {
     try {
