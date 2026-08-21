@@ -32,7 +32,6 @@ function createIconButton(iconName, tooltip, callback) {
     });
     button.set_child(new St.Icon({icon_name: iconName, style_class: 'popup-menu-icon'}));
     button.set_accessible_name(tooltip);
-    button.set_tooltip_text(tooltip);
     button.connect('clicked', callback);
     return button;
 }
@@ -73,9 +72,6 @@ class WorkspaceTitlesIndicator extends PanelMenu.Button {
         this._label.text = this._extension.getActiveWorkspaceName();
         this._aiButton.set_reactive(!locked);
         this._aiButton.set_opacity(locked ? 110 : 255);
-        this._aiButton.set_tooltip_text(locked
-            ? _('Workspace name is locked')
-            : _('Generate workspace name with AI'));
 
         this.menu.removeAll();
         const names = this._extension.getWorkspaceNames();
@@ -441,12 +437,8 @@ export default class WorkspaceTitlesExtension extends Extension {
     }
 
     _removeOverviewLabels() {
-        for (const label of this._overviewLabels)
-            label.destroy();
-        for (const actor of this._overviewThumbnailActors) {
-            if (actor.remove_style_class_name)
-                actor.remove_style_class_name('workspace-titles-overview-thumbnail');
-        }
+        // Workspace thumbnails own these labels and may dispose them first.
+        // Drop our references without touching possibly finalized actors.
         this._overviewLabels = [];
         this._overviewLabelActors = [];
         this._overviewThumbnailActors = [];
